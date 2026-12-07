@@ -1,11 +1,11 @@
 # ias_BugBusters_BoardingHouseandTenants
-# ==================================================================================
+
 # Secure Boarding House & Tenants Access Control System (CS 319 IAS Final Project)
 # Bug Busters
 # Members : Catangui, Lai Pauline
 #           Hernandez, Antoinitte
 #           Pacer, Thea Ann
-# ===================================================================================
+
 
 
 
